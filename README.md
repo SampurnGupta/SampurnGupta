@@ -1,7 +1,8 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/header-v1.svg"/><img src="assets/header-v1.svg" alt="Sampurn Gupta"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/header-v1.svg"/><img src="assets/header-v1.svg" alt="Sampurn Gupta — AI / ML Engineer"/></picture>
 
+<a href="https://sampurn.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PORTFOLIO-0d1117?style=flat-square&logoColor=ffffff"/><img src="https://img.shields.io/badge/PORTFOLIO-ffffff?style=flat-square&logoColor=000000" alt="PORTFOLIO"/></picture></a>
 <a href="https://www.linkedin.com/in/sampurngupta/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LINKEDIN-0d1117?style=flat-square&logo=linkedin&logoColor=ffffff"/><img src="https://img.shields.io/badge/LINKEDIN-ffffff?style=flat-square&logo=linkedin&logoColor=000000" alt="LINKEDIN"/></picture></a>
 <a href="https://leetcode.com/u/DivyaSam/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LEETCODE-0d1117?style=flat-square&logo=leetcode&logoColor=ffffff"/><img src="https://img.shields.io/badge/LEETCODE-ffffff?style=flat-square&logo=leetcode&logoColor=000000" alt="LEETCODE"/></picture></a>
 <a href="https://www.codechef.com/users/vivas_tale_53"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/CODECHEF-0d1117?style=flat-square&logo=codechef&logoColor=ffffff"/><img src="https://img.shields.io/badge/CODECHEF-ffffff?style=flat-square&logo=codechef&logoColor=000000" alt="CODECHEF"/></picture></a>
@@ -9,35 +10,88 @@
 
 </div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s01.svg"/><img src="assets/s01.svg" alt="01 — whoami"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/whoami.svg"/><img src="assets/whoami.svg" alt="About Sampurn"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s02.svg"/><img src="assets/s02.svg" alt="02 — system map"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ecosystem.svg"/><img src="assets/ecosystem.svg" alt="Tangent system architecture"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s03.svg"/><img src="assets/s03.svg" alt="03 — projects"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg"/><img src="assets/projects.svg" alt="Six projects"/></picture>
+## 01 &nbsp;WHOAMI
+
+- Software Engineer Intern at **sew.ai** *(current)*
+- Final-year B.Tech CSE student at **BML Munjal University**, Gurugram (CGPA 8.58)
+- Building AI systems end to end: LLMs, RAG, multi-agent pipelines, FastAPI backends
+- Drawn to finance + tech, and to AI output you can trace back to the math
+- Open to full-time roles and collaboration
+
+---
+
+## 02 &nbsp;PROJECTS
+
+- **[Tangent](https://github.com/SampurnGupta/Tangent)** ([live](https://tangent-livid.vercel.app)) — AI-based portfolio builder that grounds every AI claim in a deterministic metric.<br/>
+  `Python` `FastAPI` `Next.js` `SciPy` `PostgreSQL` `Redis` `Docker`
+
+- **[Vaani](https://github.com/SampurnGupta/Vaani)** ([live](https://vaani-7fs9.onrender.com/)) — Voice-first consultation memory for small clinics in India: the doctor just talks, and Vaani transcribes, structures and remembers the visit, then sends the patient a listenable report after doctor approval.<br/>
+  `Python` `FastAPI` `Sarvam AI` `Groq` `Twilio` `SQLite` `Docker`
+
+- **[TheRainVisuals](https://github.com/SampurnGupta/TheRainVisuals)** — Portfolio website built for a creative director.<br/>
+  `Web`
+
+- **[Multimodal RAG Chatbot](https://github.com/SampurnGupta/multimodal-rag-chatbot)** — Ingests text, URLs, images (OCR), PDFs and DOCX into a vector store and answers with streamed, cited responses.<br/>
+  `Node.js` `Express` `ChromaDB` `Ollama` `Groq`
+
+- **[DevFlow](https://github.com/SampurnGupta/DevFlow)** — Voice-to-structure assistant that turns developer speech into structured, LLM-ready JSON prompts.<br/>
+  `FastAPI` `Whisper` `GPT-4.1` `spaCy` `scikit-learn`
+
+- **[AlgoVisualizer](https://github.com/SampurnGupta/AlgoVisualizer)** — Backtracking-based Sudoku solver with a visualizer.<br/>
+  `Java` `Backtracking` `DSA`
+
+- **[TravelEase](https://github.com/SampurnGupta/TravelEase)** — Android app for travel planning and packing checklists.<br/>
+  `Java` `Android` `Gradle`
+
+- **[FlappyBird](https://github.com/SampurnGupta/FlappyBird)** — ASCII-style Flappy Bird for the Windows console.<br/>
+  `C++`
+
+---
+
+## 03 &nbsp;EXPERIENCE
+
+- **sew.ai** — Software Engineer Intern *(current)*
+- **IIT Kanpur** — Application Developer Intern
+  - Built routing libraries for P2P networks, reducing latency by 25%
+  - Developed modular Flutter components
+- **Institute of Innovation & Entrepreneurship** — Automated workflows, improved infrastructure efficiency, managed technical and content systems
+
+---
+
+## 04 &nbsp;ACHIEVEMENTS & RESPONSIBILITIES
+
+- 🥈 **2nd Position** — Promptwars x Outliers Hackathon
+- 🥉 **2nd Runner-Up** — Eightfold AI Hackathon, IIT Kanpur 2025 (Top 3 of 200+ teams across IITs & NITs)
+- **National Finalist** — Smart India Hackathon 2023 (Top 0.5% of 50,000+ nationwide submissions)
+- **Winner** — Inter-College Case Study Competition
+- **Student Academic Representative** — BML Munjal University, 2024–25
+- **Head of Sponsorship** — Propel PitchFest 2025 (ACIC-BMU)
+- **Lead** — Melange, BMU's flagship cultural fest
+
+---
+
+## 05 &nbsp;STACK
+
+- **Languages:** `C++` `Java` `Python` `JavaScript` `TypeScript` `SQL`
+- **AI / ML:** `RAG` `Embeddings` `Vector Search` `Transformers` `TensorFlow` `spaCy` `scikit-learn` `NumPy` `Pandas` `SciPy`
+- **Backend:** `FastAPI` `Flask` `Node.js` `Express` `Streamlit` `REST` `Microservices`
+- **Web:** `Next.js` `React` `Tailwind CSS`
+- **Data:** `PostgreSQL` `Redis` `MongoDB` `Supabase` `ChromaDB`
+- **Mobile:** `Flutter` `Android`
+- **Infra:** `Docker` `GitHub Actions` `Vercel` `Render` `Git` `Postman`
+
+---
+
+## 06 &nbsp;GITHUB
 
 <div align="center">
 
-<a href="https://tangent-livid.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/TANGENT%20%E2%86%97%20LIVE-0d1117?style=flat-square&logoColor=ffffff"/><img src="https://img.shields.io/badge/TANGENT%20%E2%86%97%20LIVE-ffffff?style=flat-square&logoColor=000000" alt="TANGENT%20%E2%86%97%20LIVE"/></picture></a> <a href="https://github.com/SampurnGupta/Tangent"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/TANGENT-0d1117?style=flat-square&logo=github&logoColor=ffffff"/><img src="https://img.shields.io/badge/TANGENT-ffffff?style=flat-square&logo=github&logoColor=000000" alt="TANGENT"/></picture></a> <a href="https://github.com/SampurnGupta/multimodal-rag-chatbot"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/RAG%20CHATBOT-0d1117?style=flat-square&logo=github&logoColor=ffffff"/><img src="https://img.shields.io/badge/RAG%20CHATBOT-ffffff?style=flat-square&logo=github&logoColor=000000" alt="RAG%20CHATBOT"/></picture></a> <a href="https://github.com/SampurnGupta/DevFlow"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/DEVFLOW-0d1117?style=flat-square&logo=github&logoColor=ffffff"/><img src="https://img.shields.io/badge/DEVFLOW-ffffff?style=flat-square&logo=github&logoColor=000000" alt="DEVFLOW"/></picture></a> <a href="https://github.com/SampurnGupta/AlgoVisualizer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/ALGOVISUALIZER-0d1117?style=flat-square&logo=github&logoColor=ffffff"/><img src="https://img.shields.io/badge/ALGOVISUALIZER-ffffff?style=flat-square&logo=github&logoColor=000000" alt="ALGOVISUALIZER"/></picture></a> <a href="https://github.com/SampurnGupta/TravelEase"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/TRAVELEASE-0d1117?style=flat-square&logo=github&logoColor=ffffff"/><img src="https://img.shields.io/badge/TRAVELEASE-ffffff?style=flat-square&logo=github&logoColor=000000" alt="TRAVELEASE"/></picture></a> <a href="https://github.com/SampurnGupta/FlappyBird"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/FLAPPYBIRD-0d1117?style=flat-square&logo=github&logoColor=ffffff"/><img src="https://img.shields.io/badge/FLAPPYBIRD-ffffff?style=flat-square&logo=github&logoColor=000000" alt="FLAPPYBIRD"/></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/followers/SampurnGupta?style=flat-square&label=FOLLOWERS&color=0d1117&labelColor=0d1117"/><img src="https://img.shields.io/github/followers/SampurnGupta?style=flat-square&label=FOLLOWERS&color=ffffff&labelColor=ffffff" alt="Followers"/></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/ffffff/SampurnGupta"/><img src="https://ghchart.rshah.org/000000/SampurnGupta" width="97%" alt="GitHub contribution chart"/></picture>
 
 </div>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s04.svg"/><img src="assets/s04.svg" alt="04 — telemetry"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/telemetry.svg"/><img src="assets/telemetry.svg" alt="Tangent telemetry"/></picture>
 
 <div align="center">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SampurnGupta&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&ring_color=ffffff&show_icons=false&custom_title=GITHUB%20STATS"/><img src="https://github-readme-stats.vercel.app/api?username=SampurnGupta&hide_border=true&bg_color=00000000&title_color=000000&text_color=000000&icon_color=000000&ring_color=000000&show_icons=false&custom_title=GITHUB%20STATS" width="48%" alt="GitHub statistics"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SampurnGupta&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&ring_color=ffffff&layout=compact&custom_title=LANGUAGES"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SampurnGupta&hide_border=true&bg_color=00000000&title_color=000000&text_color=000000&icon_color=000000&ring_color=000000&layout=compact&custom_title=LANGUAGES" width="48%" alt="Top languages"/></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=SampurnGupta&bg_color=00000000&color=ffffff&line=ffffff&point=ffffff&area_color=ffffff&area=true&hide_border=true&radius=0&custom_title=CONTRIBUTION%20TELEMETRY"/><img src="https://github-readme-activity-graph.vercel.app/graph?username=SampurnGupta&bg_color=00000000&color=000000&line=000000&point=000000&area_color=000000&area=true&hide_border=true&radius=0&custom_title=CONTRIBUTION%20TELEMETRY" width="97%" alt="GitHub contribution activity"/></picture>
-
+<sub>Gurugram, India · © 2026</sub>
 </div>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s05.svg"/><img src="assets/s05.svg" alt="05 — the route"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/experience.svg"/><img src="assets/experience.svg" alt="Experience, achievements and education"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s06.svg"/><img src="assets/s06.svg" alt="06 — stack"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg"/><img src="assets/stack.svg" alt="Technical stack"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"/><img src="assets/footer.svg" alt="Current status"/></picture>
-
-<!-- one responsive picture per visual; no duplicate light/dark rendering -->
