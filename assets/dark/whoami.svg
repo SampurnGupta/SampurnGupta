@@ -1,0 +1,43 @@
+<svg viewBox="0 0 1000 236" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="whoami — bio, focus, status">
+  <style>
+    :root { --ink: #FFFFFF; }
+    .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; fill: var(--ink); }
+    .m { fill-opacity: .62; } .d { fill-opacity: .42; } .gh { fill-opacity: .14; }
+    .rule { stroke: var(--ink); stroke-width: 1; stroke-opacity: .35; fill: none; }
+    .box { stroke: var(--ink); stroke-width: 1; stroke-opacity: .5; fill: none; }
+    .boxc { stroke: var(--ink); stroke-width: 1.2; stroke-opacity: .9; fill: none; }
+    .draw { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: draw 1.4s cubic-bezier(.6,0,.2,1) forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    .rise { opacity: 0; animation: rise .8s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes rise { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+    .fade { opacity: 0; animation: fade .7s ease forwards; }
+    @keyframes fade { to { opacity: 1; } }
+    .row { opacity: 0; animation: fade .55s cubic-bezier(.2,.7,.2,1) forwards; }
+    .rot { opacity: 0; animation: rot 12s linear infinite; }
+    @keyframes rot { 0%{opacity:0} 1.5%{opacity:1} 18%{opacity:1} 20%{opacity:0} 100%{opacity:0} }
+    .dot { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.35} }
+    .ring { animation: ring 2.4s ease-out infinite; }
+    @keyframes ring { 0%{transform:scale(.4);opacity:.8} 80%,100%{transform:scale(2.6);opacity:0} }
+    .flow { stroke: var(--ink); stroke-width: 1; stroke-opacity: .4; fill: none; stroke-dasharray: 3 9; animation: march 1.4s linear infinite; }
+    @keyframes march { to { stroke-dashoffset: -12; } }
+    .bar { transform: scaleX(0); animation: grow 1.1s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes grow { to { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) {
+      .rise,.fade,.row { animation: none; opacity: 1; } .draw { animation: none; stroke-dashoffset: 0; }
+      .rot { animation: none; } .rot.first { opacity: 1; } .dot,.ring,.flow { animation: none; } .ring { opacity: 0; }
+      .bar { animation: none; transform: scaleX(1); }
+    }
+  </style>
+
+  <text class="mono rise" x="48" y="32" font-size="16" style="animation-delay:0.1s">final-year B.Tech CSE student at BML Munjal University, Gurugram.</text>
+  <text class="mono rise" x="48" y="60" font-size="16" style="animation-delay:0.22s">building AI systems end to end — LLMs · RAG · multi-agent pipelines · FastAPI backends.</text>
+  <text class="mono m rise" x="48" y="88" font-size="15" style="animation-delay:0.33999999999999997s">drawn to finance + tech, and to AI output you can trace back to the math.</text>
+  <line class="rule rise" style="animation-delay:.5s;stroke-opacity:.2" x1="48" y1="116" x2="952" y2="116"/>
+  <text class="mono m rise" x="48" y="148" font-size="11" letter-spacing="2.5" style="animation-delay:0.5s">FOCUS</text>
+  <text class="mono rise" x="154" y="148" font-size="15" style="animation-delay:0.5s">LLMs &amp; RAG · Multi-Agent Systems · Backend Engineering · Quant / Finance Tech</text>
+  <text class="mono m rise" x="48" y="182" font-size="11" letter-spacing="2.5" style="animation-delay:0.65s">STATUS</text>
+  <text class="mono rise" x="154" y="182" font-size="15" style="animation-delay:0.65s">open to internships · full-time roles · collaboration</text>
+  <text class="mono m rise" x="48" y="216" font-size="11" letter-spacing="2.5" style="animation-delay:0.8s">ALSO</text>
+  <text class="mono rise" x="154" y="216" font-size="15" style="animation-delay:0.8s">Head of Sponsorship, PitchFest 2025 · Student Academic Representative, BMU</text>
+</svg>
