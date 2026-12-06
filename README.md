@@ -86,7 +86,7 @@
 
 ---
 
-## 06 &nbsp;GITHUB
+<!-- ## 06 &nbsp;GITHUB
 
 <div align="center">
 
@@ -94,7 +94,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/ffffff/SampurnGupta"/><img src="https://ghchart.rshah.org/000000/SampurnGupta" width="97%" alt="GitHub contribution chart"/></picture>
 
-</div>
+</div> -->
 
 <!-- <div align="center">
 <sub>Gurugram, India · © 2026</sub>
