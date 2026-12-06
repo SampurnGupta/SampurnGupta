@@ -12,10 +12,10 @@
 
 ## 01 &nbsp;WHOAMI
 
-- Software Engineer Intern at **sew.ai** *(current)*
+- Software Engineer Intern at **SEW.ai** *(current)*
 - Final-year B.Tech CSE student at **BML Munjal University**, Gurugram (CGPA 8.58)
-- Building AI systems end to end: LLMs, RAG, multi-agent pipelines, FastAPI backends
-- Drawn to finance + tech, and to AI output you can trace back to the math
+- Building Production Grade AI systems (end to end): Multi-Agent pipelines, Automations, RAG, FastAPI backends
+- Interested in Product, Finance and Tech
 - Open to full-time roles and collaboration
 
 ---
@@ -28,11 +28,8 @@
 - **[Vaani](https://github.com/SampurnGupta/Vaani)** ([live](https://vaani-7fs9.onrender.com/)) — Voice-first consultation memory for small clinics in India: the doctor just talks, and Vaani transcribes, structures and remembers the visit, then sends the patient a listenable report after doctor approval.<br/>
   `Python` `FastAPI` `Sarvam AI` `Groq` `Twilio` `SQLite` `Docker`
 
-- **[TheRainVisuals](https://github.com/SampurnGupta/TheRainVisuals)** — Portfolio website built for a creative director.<br/>
+- **[TheRainVisuals](https://github.com/SampurnGupta/TheRainVisuals)** ([live](https://therainvisuals.in/))— Portfolio website built for a creative director.<br/>
   `Web`
-
-- **[Multimodal RAG Chatbot](https://github.com/SampurnGupta/multimodal-rag-chatbot)** — Ingests text, URLs, images (OCR), PDFs and DOCX into a vector store and answers with streamed, cited responses.<br/>
-  `Node.js` `Express` `ChromaDB` `Ollama` `Groq`
 
 - **[DevFlow](https://github.com/SampurnGupta/DevFlow)** — Voice-to-structure assistant that turns developer speech into structured, LLM-ready JSON prompts.<br/>
   `FastAPI` `Whisper` `GPT-4.1` `spaCy` `scikit-learn`
@@ -43,6 +40,9 @@
 - **[TravelEase](https://github.com/SampurnGupta/TravelEase)** — Android app for travel planning and packing checklists.<br/>
   `Java` `Android` `Gradle`
 
+- **[Multimodal RAG Chatbot](https://github.com/SampurnGupta/multimodal-rag-chatbot)** — Ingests text, URLs, images (OCR), PDFs and DOCX into a vector store and answers with streamed, cited responses.<br/>
+  `Node.js` `Express` `ChromaDB` `Ollama` `Groq`
+
 - **[FlappyBird](https://github.com/SampurnGupta/FlappyBird)** — ASCII-style Flappy Bird for the Windows console.<br/>
   `C++`
 
@@ -50,11 +50,16 @@
 
 ## 03 &nbsp;EXPERIENCE
 
-- **sew.ai** — Software Engineer Intern *(current)*
+- **SEW.ai** — Software Engineer Intern *(current)*
+- **BRIK** — Founder's Office: Building Automation SAAS in D2C Segment. Worked on 
+  - Product Development
+  - Sales
+  - Stakeholder Communication
+- **Institute of Innovation & Entrepreneurship** — Technical Operations Lead
+  - Automated workflows, improved infrastructure efficiency, managed technical and content systems
 - **IIT Kanpur** — Application Developer Intern
   - Built routing libraries for P2P networks, reducing latency by 25%
   - Developed modular Flutter components
-- **Institute of Innovation & Entrepreneurship** — Automated workflows, improved infrastructure efficiency, managed technical and content systems
 
 ---
 
@@ -63,7 +68,6 @@
 - 🥈 **2nd Position** — Promptwars x Outliers Hackathon
 - 🥉 **2nd Runner-Up** — Eightfold AI Hackathon, IIT Kanpur 2025 (Top 3 of 200+ teams across IITs & NITs)
 - **National Finalist** — Smart India Hackathon 2023 (Top 0.5% of 50,000+ nationwide submissions)
-- **Winner** — Inter-College Case Study Competition
 - **Student Academic Representative** — BML Munjal University, 2024–25
 - **Head of Sponsorship** — Propel PitchFest 2025 (ACIC-BMU)
 - **Lead** — Melange, BMU's flagship cultural fest
@@ -72,13 +76,13 @@
 
 ## 05 &nbsp;STACK
 
-- **Languages:** `C++` `Java` `Python` `JavaScript` `TypeScript` `SQL`
-- **AI / ML:** `RAG` `Embeddings` `Vector Search` `Transformers` `TensorFlow` `spaCy` `scikit-learn` `NumPy` `Pandas` `SciPy`
-- **Backend:** `FastAPI` `Flask` `Node.js` `Express` `Streamlit` `REST` `Microservices`
-- **Web:** `Next.js` `React` `Tailwind CSS`
+- **Languages:** `C++` `Java` `Python` `JavaScript` `SQL`
+- **AI / ML:** `LLM Pipelines` `Langchain/Langraph` `RAG` `Embeddings` `Vector Search` `Transformers` `scikit-learn` `NumPy` `Pandas` `SciPy` 
+- **Backend:** `FastAPI` `Flask` `Node.js` `Express` `REST` `Microservices`
+- **Web:** `React` `Tailwind CSS`
 - **Data:** `PostgreSQL` `Redis` `MongoDB` `Supabase` `ChromaDB`
-- **Mobile:** `Flutter` `Android`
-- **Infra:** `Docker` `GitHub Actions` `Vercel` `Render` `Git` `Postman`
+- **Infra:** `Docker` `GitHub Actions` `Vercel` `Render` `Git` `Postman` `Grafana` `n8n`
+- **Fundamentals:** `DSA` `OOP` `DBMS` `Operating Systems` `Distributed Systems` `Agile/SDLC`
 
 ---
 
@@ -92,6 +96,6 @@
 
 </div>
 
-<div align="center">
+<!-- <div align="center">
 <sub>Gurugram, India · © 2026</sub>
-</div>
+</div> -->
